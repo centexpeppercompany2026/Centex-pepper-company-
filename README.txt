@@ -1,0 +1,1 @@
+Upload index.html and styles.css to any web host. Replace placeholder email and add your logo/mascot images.
